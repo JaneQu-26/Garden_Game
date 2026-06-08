@@ -1,0 +1,60 @@
+
+<html>
+<script>
+function purple()
+{
+document.getElementById("one").src = "purple.png";
+}
+function blue()
+{
+document.getElementById("two").src = "blue.png";
+}
+function red()
+{
+document.getElementById("three").src = "red.png";
+}
+function orange()
+{
+document.getElementById("four").src = "orange.png";
+}
+function yellow()
+{
+document.getElementById("five").src = "yellow.png";
+}
+function white()
+{
+document.getElementById("six").src = "white.png";
+}
+function reset()
+{
+document.getElementById("one").src = "dirts.png";
+document.getElementById("two").src = "dirts.png";
+document.getElementById("three").src = "dirts.png";
+document.getElementById("four").src = "dirts.png";
+document.getElementById("five").src = "dirts.png";
+document.getElementById("six").src = "dirts.png";
+}
+</script>
+<div class="background" style="background-image: url('/home/zhi/Downloads/garden2/grass-background.jpg')">
+<div class="background" style="background-image: url('/home/zhi/Downloads/garden2/sign.png'); width: 280; height: 145; background-repeat: no-repeat;">
+<p style="color: white; position: relative; top: 70; left: 40;">Welcome to Your  Garden!</p>
+</div>
+<table align="center">
+<tr>
+<td style="padding: 10px;"><img id="one" src="dirts.png"><p><input type="button" id="theButton" value="Plant Flower!" onclick="purple()"></p></td>
+<td style="padding: 10px;"><img id="two" src="dirts.png"><p><input type="button" id="theButton" value="Plant Flower!" onclick="blue()"></p></td>
+<td style="padding: 10px;"><img id="three" src="dirts.png"><p><input type="button" id="theButton" value="Plant Flower!" onclick="red()"></p></td>
+</tr>
+<tr>
+<td style="padding: 10px;"><img id="four" src="dirts.png"><p><input type="button" id="theButton" value="Plant Flower!" onclick="orange()"></p></td>
+<td style="padding: 10px;"><img id="five" src="dirts.png"><p><input type="button" id="theButton" value="Plant Flower!" onclick="yellow()"></p></td>
+<td style="padding: 10px;"><img id="six" src="dirts.png"><p><input type="button" id="theButton" value="Plant Flower!" onclick="white()"></p></td>
+</tr>
+
+</table>
+<div class="background" style="background-image: url('/home/zhi/Downloads/garden2/shovel.png'); width: 280; height: 200; background-repeat: no-repeat;">
+<button class="button" style="background-color: rgb(92, 41, 7); color: white;" onclick="reset()">Reset plants</button>
+</div>
+    
+</div>
+</html>
